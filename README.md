@@ -23,7 +23,7 @@ Clarity is a lightweight, open-source browser built to stay out of your way—fo
 - **Firefox WebExtensions** — Install and manage signed `.xpi` extensions from local files or direct URLs.
 - **Encrypted Password Vault** — Hardware-backed local storage (`AES-256-GCM` via Android Keystore) with CSV/JSON import and autofill.
 - **Smart Tab Management** — Memory-aware background tab hibernation and configurable auto-close schedules.
-- **Clean Everyday Tools** — Floating bottom bar, Find in Page, Desktop Site toggle, pull-to-refresh, and fullscreen video.
+- **Clean Everyday Tools** — Floating bottom bar,pull-to-refresh, and fullscreen video.
 
 ## Download
 
